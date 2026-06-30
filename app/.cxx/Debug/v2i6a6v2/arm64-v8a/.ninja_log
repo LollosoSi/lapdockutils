@@ -1,0 +1,16 @@
+# ninja log v5
+0	1574	8038470631963119	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+1586	1847	8038470634587974	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+6	124	8038483910476810	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+125	265	8038483911846151	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+2	108	8038485298835085	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+109	189	8038485299596954	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+2	89	8038487194360819	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+90	168	8038487195114061	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+1	133	8038489643474788	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+133	240	8038489644471871	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+2	99	8038499990292107	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+100	194	8038499991172668	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+4	373	8045063918328833	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	f8e609d04b4d0c2e
+373	708	8045063921535379	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/arm64-v8a/liblapdockmanagerndk.so	2a09d760e3a9883d
+1	14	0	clean	de186f78f8a4a93f

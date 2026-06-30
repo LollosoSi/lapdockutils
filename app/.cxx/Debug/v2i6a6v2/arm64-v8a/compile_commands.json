@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/.cxx/Debug/v2i6a6v2/arm64-v8a",
+  "command": "C:\\Users\\arocc\\AppData\\Local\\Android\\Sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android33 --sysroot=C:/Users/arocc/AppData/Local/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlapdockmanagerndk_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\lapdockmanagerndk.dir\\native-lib.cpp.o -c C:\\Users\\arocc\\AndroidStudioProjects\\LapdockManagerNDK\\app\\src\\main\\cpp\\native-lib.cpp",
+  "file": "C:\\Users\\arocc\\AndroidStudioProjects\\LapdockManagerNDK\\app\\src\\main\\cpp\\native-lib.cpp"
+}
+]
