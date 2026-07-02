@@ -1,0 +1,3 @@
+C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/.cxx/Debug/v2i6a6v2/armeabi-v7a/CMakeFiles/lapdockmanagerndk.dir
+C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/.cxx/Debug/v2i6a6v2/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/.cxx/Debug/v2i6a6v2/armeabi-v7a/CMakeFiles/rebuild_cache.dir

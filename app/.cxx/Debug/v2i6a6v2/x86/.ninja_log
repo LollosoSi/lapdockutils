@@ -1,2 +1,4 @@
 # ninja log v5
 0	11	0	clean	de186f78f8a4a93f
+0	972	8045137526914581	CMakeFiles/lapdockmanagerndk.dir/native-lib.cpp.o	60bab41c51f152da
+974	1842	8045137531695060	C:/Users/arocc/AndroidStudioProjects/LapdockManagerNDK/app/build/intermediates/cxx/Debug/v2i6a6v2/obj/x86/liblapdockmanagerndk.so	27efdc0df8b9823
